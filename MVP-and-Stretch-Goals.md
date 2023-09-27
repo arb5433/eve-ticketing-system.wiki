@@ -16,6 +16,7 @@
 * Fuzzworks price estimate integration
 * User rating system
 * Eve Auth
+* Selling/ Buying production slots
 
 
 
