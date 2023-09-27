@@ -24,6 +24,9 @@
    - ConsumerId: number (FK)
    - ProducerId: number (nullable, FK)
    - RequestedTimeframe: string
+   - Downpayment: number (nullable)
+   - AcceptedByConsumer: boolean
+   - AcceptedByProducer: boolean
 
 
 
