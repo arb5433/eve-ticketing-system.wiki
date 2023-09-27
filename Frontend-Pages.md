@@ -8,7 +8,7 @@
 
 # Production Page
     - Shows any production projects that you have accepted, allows for updates and order status propagation
-    - Drag and drop status propigation
+    - Drag and drop status propagation
     - Producers only
 
 # View all available orders page
