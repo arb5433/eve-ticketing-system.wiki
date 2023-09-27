@@ -11,6 +11,8 @@
    - Type: enum
    - AccessLevelId: number (FK)
    - Description: string
+   - Corp: string
+   - Alliance: string
 
 
 * AccessLevel
