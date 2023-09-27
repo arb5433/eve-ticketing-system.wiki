@@ -15,10 +15,10 @@
    - Alliance: string
 
 
-* AccessLevel
+# AccessLevel
    - Name: string
 
-* Order
+# Order
    - Description: string
    - Status: enum
    - PricePerUnit: number
